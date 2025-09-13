@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_app_bar.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_buttom.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_circle_avatar.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt_form_field.dart';
-import 'package:madunia_admin/features/manipulate_users/presentation/view_model/cubits/manipulate_users_cubit/manipulate_users_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_app_bar.dart';
+import 'package:madunia/core/utils/widgets/custom_buttom.dart';
+import 'package:madunia/core/utils/widgets/custom_circle_avatar.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/core/utils/widgets/custom_txt_form_field.dart';
+import 'package:madunia/features/manipulate_users/presentation/view_model/cubits/manipulate_users_cubit/manipulate_users_cubit.dart';
 
 class AddNewUserBody extends StatelessWidget {
   const AddNewUserBody({super.key});

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_scaffold.dart';
-import 'package:madunia_admin/features/all_users/data/models/app_user_model.dart';
-import 'package:madunia_admin/features/user_details/presentation/view/widgets/user_details_profile_section.dart';
-import 'package:madunia_admin/features/user_details/presentation/view/widgets/user_other_details_cards_grid_view.dart';
-import 'package:madunia_admin/features/user_details/presentation/view/widgets/user_payment_details_cards_grid_view.dart';
-import 'package:madunia_admin/features/user_details/presentation/view_model/cubit/user_details_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_scaffold.dart';
+import 'package:madunia/features/all_users/data/models/app_user_model.dart';
+import 'package:madunia/features/user_details/presentation/view/widgets/user_details_profile_section.dart';
+import 'package:madunia/features/user_details/presentation/view/widgets/user_other_details_cards_grid_view.dart';
+import 'package:madunia/features/user_details/presentation/view/widgets/user_payment_details_cards_grid_view.dart';
+import 'package:madunia/features/user_details/presentation/view_model/cubit/user_details_cubit.dart';
 
 class UserDetailsScreen extends StatelessWidget {
   final AppUser? user;

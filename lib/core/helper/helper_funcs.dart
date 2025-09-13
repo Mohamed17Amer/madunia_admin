@@ -3,10 +3,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:madunia_admin/core/utils/router/app_screens.dart';
-import 'package:madunia_admin/features/debit_report/presentation/view/pages/add_debit_item_screen.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view/pages/add_owned_item_screen.dart';
-import 'package:madunia_admin/features/user_details/presentation/view_model/cubit/user_details_cubit.dart';
+import 'package:madunia/core/utils/router/app_screens.dart';
+import 'package:madunia/features/debit_report/presentation/view/pages/add_debit_item_screen.dart';
+import 'package:madunia/features/owned_report/presentation/view/pages/add_owned_item_screen.dart';
+import 'package:madunia/features/user_details/presentation/view_model/cubit/user_details_cubit.dart';
+
 import 'package:toastification/toastification.dart';
 
 // generate unique codes

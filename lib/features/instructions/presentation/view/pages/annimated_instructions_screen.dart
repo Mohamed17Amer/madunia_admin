@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
 
 class AnimatedInstructionsScreen extends StatefulWidget {
   const AnimatedInstructionsScreen({super.key});
@@ -81,7 +81,7 @@ class _AnimatedInstructionsScreenState
   }
 
   final instructions = [
-    "يُطلب اسم المستخدم وكلمة المرور من الأدمن مُباشرةً",
+    "يُطلب اسم المستخدم من الأدمن مُباشرةً",
     "يتم إمهال فترة لتحويل الإيجار من يوم 1 إلى يوم 4 من كل شهر.",
 
     "يتم تسليم الإيجار لصاحب السكن يوم 5 من كل شهر.",

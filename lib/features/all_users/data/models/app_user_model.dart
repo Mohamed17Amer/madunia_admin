@@ -1,4 +1,5 @@
-import 'package:madunia_admin/features/debit_report/data/models/debit_item_model.dart';
+
+import 'package:madunia/features/debit_report/data/models/debit_item_model.dart';
 
 class AppUser {
   final String id;

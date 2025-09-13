@@ -1,17 +1,24 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_app_bar.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/all_users/presentation/view/widgets/all_users_sliver_list.dart';
-import 'package:madunia_admin/features/all_users/presentation/view_model/cubit/all_users_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_app_bar.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/all_users/presentation/view/widgets/all_users_sliver_list.dart' show AllUsersSliverList;
+import 'package:madunia/features/all_users/presentation/view_model/cubit/all_users_cubit.dart';
+import 'package:madunia/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
 
 class AllUsersScreen extends StatelessWidget {
   const AllUsersScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return BlocProvider(
-      create: (context) => AllUsersCubit()..getAllUsers(),
+    return MultiBlocProvider(
+      providers: [
+
+    BlocProvider(create:  (context) => AllUsersCubit()..getAllUsers(),),
+      
+          BlocProvider(create:  (context) => MonthlyTransactionsCubit()..checkAndRunMonthlyDebits(),)
+
+      ],
       child: Padding(
         padding: const EdgeInsets.all(8.0),
         child: CustomScrollView(

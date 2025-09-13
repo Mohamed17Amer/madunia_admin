@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
 
 class CustomTxtFormField extends StatelessWidget {
   // You can add properties here if needed, like controller, decoration, etc.

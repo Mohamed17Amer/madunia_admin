@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
-import 'package:madunia_admin/features/app/presentation/view_model/cubit/app_cubit.dart';
-class CustomBottomNavBar extends StatelessWidget {
+import 'package:madunia/core/utils/colors/app_colors.dart';
+import 'package:madunia/features/app/presentation/view_model/cubit/app_cubit.dart';class CustomBottomNavBar extends StatelessWidget {
   const CustomBottomNavBar({super.key});
 
   @override

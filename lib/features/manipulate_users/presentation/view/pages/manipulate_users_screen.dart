@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_app_bar.dart';
-import 'package:madunia_admin/features/manipulate_users/presentation/view/widgets/all_admin_privileges.dart';
+import 'package:madunia/core/utils/widgets/custom_app_bar.dart';
+import 'package:madunia/features/manipulate_users/presentation/view/widgets/all_admin_privileges.dart';
 
 class ManipulateUsersScreen extends StatelessWidget {
   const ManipulateUsersScreen({super.key});

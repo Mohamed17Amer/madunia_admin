@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_app_bar.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/all_users/data/models/app_user_model.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view/widgets/add_owned_item_screen_widgets/add_new_owned_item_button.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view/widgets/owned_screen_widgets/owned_sliver_list.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view_model/cubits/owned_report_cubit/owned_report_cubit.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
+import 'package:madunia/core/utils/widgets/custom_app_bar.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/all_users/data/models/app_user_model.dart';
+import 'package:madunia/features/owned_report/presentation/view/widgets/add_owned_item_screen_widgets/add_new_owned_item_button.dart';
+import 'package:madunia/features/owned_report/presentation/view/widgets/owned_screen_widgets/owned_sliver_list.dart';
+import 'package:madunia/features/owned_report/presentation/view_model/cubits/owned_report_cubit/owned_report_cubit.dart';
 
 class OwnedScreenBody extends StatelessWidget {
   final AppUser user;

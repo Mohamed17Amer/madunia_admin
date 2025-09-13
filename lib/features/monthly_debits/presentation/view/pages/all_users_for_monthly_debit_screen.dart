@@ -1,17 +1,18 @@
 // Updated AllUsersForMonthlyTransactionsScreen
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_app_bar.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_scaffold.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/all_users/presentation/view_model/cubit/all_users_cubit.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/widgets/all_users_sliver_list.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/widgets/monthly_execution_button.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/widgets/selection_control_button.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_app_bar.dart';
+import 'package:madunia/core/utils/widgets/custom_scaffold.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/all_users/presentation/view_model/cubit/all_users_cubit.dart';
+import 'package:madunia/features/monthly_debits/presentation/view/widgets/add_debit_item_screen_widgets/all_users_sliver_list.dart';
+import 'package:madunia/features/monthly_debits/presentation/view/widgets/adding_execution_button.dart';
+import 'package:madunia/features/monthly_debits/presentation/view/widgets/selection_control_button.dart';
+import 'package:madunia/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
 
 class AllUsersForMonthlyTransactionsScreen extends StatelessWidget {
-  const AllUsersForMonthlyTransactionsScreen({super.key});
+  final bool isMonthlyDebit;
+  const AllUsersForMonthlyTransactionsScreen({super.key, required this.isMonthlyDebit});
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +36,7 @@ class AllUsersForMonthlyTransactionsScreen extends StatelessWidget {
             ],
           ),
         ),
-        floatingActionButton: MonthlyExecutionButton(),
+        floatingActionButton: AddingExecutionButton(isMonthlyDebit:isMonthlyDebit),
       ),
     );
   }
@@ -44,7 +45,7 @@ class AllUsersForMonthlyTransactionsScreen extends StatelessWidget {
     return <Widget>[
       const SliverToBoxAdapter(child: SafeArea(child: SizedBox(height: 5))),
       const SliverToBoxAdapter(
-        child: CustomAppBar(title: "إضافة مديونية شهرية"),
+        child: CustomAppBar(title: "إضافة مديونية "),
       ),
       const SliverToBoxAdapter(child: SizedBox(height: 20)),
     ];

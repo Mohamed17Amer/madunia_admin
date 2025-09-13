@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/helper/helper_funcs.dart';
+import 'package:madunia/core/helper/helper_funcs.dart';
 
-class UserDetailsCardItemContainer extends StatelessWidget {
+class CustomSquareCardItemContainer extends StatelessWidget {
   Widget? itemBody;
-  UserDetailsCardItemContainer({super.key, required this.itemBody});
+  CustomSquareCardItemContainer({super.key, required this.itemBody});
 
   @override
   Widget build(BuildContext context) {

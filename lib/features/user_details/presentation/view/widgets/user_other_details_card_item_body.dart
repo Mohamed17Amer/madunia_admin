@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/all_users/data/models/app_user_model.dart';
-import 'package:madunia_admin/features/user_details/presentation/view_model/cubit/user_details_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/all_users/data/models/app_user_model.dart';
+import 'package:madunia/features/user_details/presentation/view_model/cubit/user_details_cubit.dart';
 
 class UserOtherDetailsCardItemBody extends StatelessWidget {
   final AppUser? user;
@@ -15,7 +15,6 @@ class UserOtherDetailsCardItemBody extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
-        // debit item name
         Align(
           alignment: Alignment.topRight,
           child: CustomTxt(
@@ -26,14 +25,12 @@ class UserOtherDetailsCardItemBody extends StatelessWidget {
           ),
         ),
 
-        // debit item value
         Align(
           alignment: Alignment.topLeft,
           child: CustomTxt(title: "", fontWeight: FontWeight.bold),
         ),
         SizedBox(height: 10),
 
-        // debit item copy
       ],
     );
   }

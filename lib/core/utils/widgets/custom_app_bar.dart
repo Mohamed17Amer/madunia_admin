@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
 
 class CustomAppBar extends StatelessWidget {
   final String title;

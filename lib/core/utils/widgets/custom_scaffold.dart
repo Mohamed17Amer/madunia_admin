@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
 
 class CustomScaffold extends StatelessWidget {
   Widget body;
@@ -26,6 +26,8 @@ class CustomScaffold extends StatelessWidget {
         ),
 
         floatingActionButton:floatingActionButton ,
+                floatingActionButtonLocation: FloatingActionButtonLocation.centerTop,
+
       ),
     );
   }

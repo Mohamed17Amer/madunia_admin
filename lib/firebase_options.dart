@@ -85,5 +85,4 @@ class DefaultFirebaseOptions {
     storageBucket: 'mdunia-4de29.firebasestorage.app',
     measurementId: 'G-21TR3HT8CC',
   );
-
 }

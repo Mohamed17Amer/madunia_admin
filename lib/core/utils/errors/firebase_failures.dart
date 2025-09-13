@@ -1,5 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:madunia_admin/core/utils/errors/failure.dart';
+import 'package:madunia/core/utils/errors/failure.dart';
 
 class FirebaseFailure extends Failure {
   FirebaseFailure(super.message);
