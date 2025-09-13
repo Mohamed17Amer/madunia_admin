@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
 
 class SelectAllButton extends StatelessWidget {
   MonthlyTransactionsCubit monthlyCubit;

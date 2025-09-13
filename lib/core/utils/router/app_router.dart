@@ -1,18 +1,21 @@
 import 'package:go_router/go_router.dart';
-import 'package:madunia_admin/core/utils/router/app_screens.dart';
-import 'package:madunia_admin/features/all_users/data/models/app_user_model.dart';
-import 'package:madunia_admin/features/debit_report/presentation/view/pages/add_debit_item_screen.dart';
-import 'package:madunia_admin/features/all_users/presentation/view/pages/all_users_screen.dart';
-import 'package:madunia_admin/features/app/presentation/view/pages/starting_screen.dart';
-import 'package:madunia_admin/features/debit_report/presentation/view/pages/debit_screen.dart';
-import 'package:madunia_admin/features/manipulate_users/presentation/view/pages/add_new_user_screen.dart';
-import 'package:madunia_admin/features/manipulate_users/presentation/view/pages/delete_user_screen.dart';
-import 'package:madunia_admin/features/manipulate_users/presentation/view/pages/manipulate_users_screen.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/pages/all_users_screen.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view/pages/add_owned_item_screen.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view/pages/owned_screen.dart';
-import 'package:madunia_admin/features/user_details/presentation/view/pages/user_details_screen.dart';
-import 'package:madunia_admin/features/instructions/presentation/view/pages/annimated_instructions_screen.dart';
+import 'package:madunia/core/utils/router/app_screens.dart';
+import 'package:madunia/features/adding_debit_ways/presentation/views/pages/adding_debits_ways_screen.dart';
+import 'package:madunia/features/debit_report/presentation/view/pages/add_debit_item_screen.dart';
+import 'package:madunia/features/debit_report/presentation/view/pages/debit_screen.dart';
+import 'package:madunia/features/instructions/presentation/view/pages/annimated_instructions_screen.dart';
+import 'package:madunia/features/manipulate_users/presentation/view/pages/add_new_user_screen.dart';
+import 'package:madunia/features/manipulate_users/presentation/view/pages/delete_user_screen.dart' show DeleteUserScreen;
+import 'package:madunia/features/manipulate_users/presentation/view/pages/manipulate_users_screen.dart';
+import 'package:madunia/features/monthly_debits/presentation/view/pages/all_users_for_monthly_debit_screen.dart';
+import 'package:madunia/features/owned_report/presentation/view/pages/add_owned_item_screen.dart';
+import 'package:madunia/features/owned_report/presentation/view/pages/owned_screen.dart';
+
+import '../../../features/all_users/data/models/app_user_model.dart';
+import '../../../features/all_users/presentation/view/pages/all_users_screen.dart';
+import '../../../features/app/presentation/view/pages/starting_screen.dart';
+import '../../../features/user_details/presentation/view/pages/user_details_screen.dart';
+
 
 abstract class AppRouter {
   static final router = GoRouter(
@@ -130,11 +133,20 @@ abstract class AppRouter {
       GoRoute(
         path: AppScreens.allUsersFormonthlyTransactionsScreen,
         builder: (context, state) {
-          return AllUsersForMonthlyTransactionsScreen();
+          final extraMap = state.extra as Map<String, dynamic>;
+          final isMonthlyDebit = extraMap["isMonthlyDebit"] as bool;
+          return AllUsersForMonthlyTransactionsScreen(isMonthlyDebit: isMonthlyDebit,);
         },
       ),
   
   
+  
+     GoRoute(
+        path: AppScreens.addingDebitsWaysScreen,
+        builder: (context, state) {
+          return AddingDebitsWaysScreen();
+        },
+      ),
   
   
   

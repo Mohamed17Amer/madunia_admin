@@ -30,6 +30,7 @@ class CustomTxt extends StatelessWidget {
       maxLines: 1,
       overflow: TextOverflow.ellipsis,
       minFontSize: 22,
+      
     );
   }
 }

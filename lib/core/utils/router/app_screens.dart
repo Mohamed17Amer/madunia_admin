@@ -14,4 +14,7 @@ class AppScreens {
 
   static const String addNewUserScreen = "/add_new_user";
   static const String deleteUserScreen = "/delete_user";
+
+
+  static const String addingDebitsWaysScreen = "/add_debits_ways";
 }

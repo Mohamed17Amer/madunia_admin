@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
-import 'package:madunia_admin/features/app/presentation/view_model/cubit/app_cubit.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
+import 'package:madunia/features/app/presentation/view_model/cubit/app_cubit.dart';
 
 class CustomBottomNavBarItem extends StatelessWidget {
   const CustomBottomNavBarItem({

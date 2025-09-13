@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
 
 class CustomErrorSnakbar {
   final String errMessage;

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
-import 'package:madunia_admin/features/owned_report/data/models/owned_item_model.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view/widgets/owned_screen_widgets/owned_report_item.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view_model/cubits/owned_report_cubit/owned_report_cubit.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
+import 'package:madunia/features/owned_report/data/models/owned_item_model.dart';
+import 'package:madunia/features/owned_report/presentation/view/widgets/owned_screen_widgets/owned_report_item.dart';
+import 'package:madunia/features/owned_report/presentation/view_model/cubits/owned_report_cubit/owned_report_cubit.dart';
 
 class OwnedSliverList extends StatelessWidget {
   final List<OwnedItem> allUserItemsOwned;

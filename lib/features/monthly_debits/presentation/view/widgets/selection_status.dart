@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
 
 class SelectionStatus extends StatelessWidget {
   MonthlyTransactionsCubit monthlyCubit;
@@ -14,17 +14,22 @@ class SelectionStatus extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        CustomTxt(
-          title: "المحددون: $selectedCount من $usersListLength",
-          fontWeight: FontWeight.bold,
-          fontSize: 16,
+        Expanded(
+          child: CustomTxt(
+            title: "المحددون: $selectedCount من $usersListLength",
+            fontWeight: FontWeight.bold,
+            fontSize: 16,
+           // overflow: TextOverflow.ellipsis,
+          ),
         ),
         if (selectedCount > 0)
-          TextButton.icon(
-            onPressed: () => monthlyCubit.clearSelection(),
-            icon: const Icon(Icons.clear, size: 18),
-            label: const CustomTxt(title: "إلغاء التحديد"),
-            style: TextButton.styleFrom(foregroundColor: Colors.red),
+          Expanded(
+            child: TextButton.icon(
+              onPressed: () => monthlyCubit.clearSelection(),
+              icon: const Icon(Icons.clear, size: 18),
+              label: const CustomTxt(title: "إلغاء التحديد"),
+              style: TextButton.styleFrom(foregroundColor: Colors.red),
+            ),
           ),
       ],
     );

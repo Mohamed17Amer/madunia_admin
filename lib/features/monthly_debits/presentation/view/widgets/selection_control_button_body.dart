@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/widgets/select_all_button.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/widgets/selection_status.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
+import 'package:madunia/features/monthly_debits/presentation/view/widgets/select_all_button.dart';
+import 'package:madunia/features/monthly_debits/presentation/view/widgets/selection_status.dart';
+import 'package:madunia/features/monthly_debits/presentation/view_model/cubit/monthly_transactions_cubit.dart';
 
 class SelectionControlButtonBody extends StatelessWidget {
   MonthlyTransactionsCubit monthlyCubit;

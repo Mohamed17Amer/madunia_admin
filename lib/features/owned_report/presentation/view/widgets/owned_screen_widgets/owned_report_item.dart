@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:madunia_admin/core/utils/colors/app_colors.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_icon.dart';
-import 'package:madunia_admin/core/utils/widgets/custom_txt.dart';
-import 'package:madunia_admin/features/owned_report/data/models/owned_item_model.dart';
-import 'package:madunia_admin/features/owned_report/presentation/view_model/cubits/owned_report_cubit/owned_report_cubit.dart';
+import 'package:madunia/core/utils/colors/app_colors.dart';
+import 'package:madunia/core/utils/widgets/custom_icon.dart';
+import 'package:madunia/core/utils/widgets/custom_txt.dart';
+import 'package:madunia/features/owned_report/data/models/owned_item_model.dart';
+import 'package:madunia/features/owned_report/presentation/view_model/cubits/owned_report_cubit/owned_report_cubit.dart';
 
 class OwnedReportItem extends StatelessWidget {
   final OwnedItem? ownedItem;

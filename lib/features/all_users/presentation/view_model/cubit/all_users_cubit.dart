@@ -3,11 +3,10 @@ import 'dart:developer';
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/core/helper/helper_funcs.dart';
-import 'package:madunia_admin/core/services/firebase_sevices.dart';
-import 'package:madunia_admin/core/utils/events/event_bus.dart';
-import 'package:madunia_admin/features/all_users/data/models/app_user_model.dart';
-
+import 'package:madunia/core/helper/helper_funcs.dart';
+import 'package:madunia/core/services/firebase/user_service.dart';
+import 'package:madunia/core/utils/events/event_bus.dart';
+import 'package:madunia/features/all_users/data/models/app_user_model.dart';
 part 'all_users_state.dart';
 
 class AllUsersCubit extends Cubit<AllUsersState> {
@@ -26,7 +25,8 @@ class AllUsersCubit extends Cubit<AllUsersState> {
   final GlobalKey<FormState> repairScreenKey = GlobalKey<FormState>();
 
   // firestore instance
-  FirestoreService firestoreService = FirestoreService();
+  //FirestoreService firestoreService = FirestoreService();
+UserService firestoreService = UserService();
 
   /// ********************************* functions ***************************
 

@@ -2,11 +2,11 @@ import 'dart:developer';
 import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/material.dart';
-import 'package:madunia_admin/features/all_users/presentation/view/pages/all_users_screen.dart';
-import 'package:madunia_admin/features/app/presentation/view/widgets/custom_bottom_nav_bar_item.dart';
-import 'package:madunia_admin/features/instructions/presentation/view/pages/annimated_instructions_screen.dart';
-import 'package:madunia_admin/features/manipulate_users/presentation/view/pages/manipulate_users_screen.dart';
-import 'package:madunia_admin/features/monthly_debits/presentation/view/pages/all_users_screen.dart';
+import 'package:madunia/features/adding_debit_ways/presentation/views/pages/adding_debits_ways_screen.dart';
+import 'package:madunia/features/all_users/presentation/view/pages/all_users_screen.dart';
+import 'package:madunia/features/app/presentation/view/widgets/custom_bottom_nav_bar_item.dart';
+import 'package:madunia/features/instructions/presentation/view/pages/annimated_instructions_screen.dart';
+import 'package:madunia/features/manipulate_users/presentation/view/pages/manipulate_users_screen.dart';
 part 'app_state.dart';
 
 class AppCubit extends Cubit<AppState> {
@@ -17,7 +17,8 @@ class AppCubit extends Cubit<AppState> {
   static final List<Widget> pagesViews = [
     AllUsersScreen(),
     ManipulateUsersScreen(),
-    AllUsersForMonthlyTransactionsScreen(),
+    AddingDebitsWaysScreen(),
+    // AllUsersForMonthlyTransactionsScreen(),
     AnimatedInstructionsScreen(),
   ];
 
@@ -48,6 +49,4 @@ class AppCubit extends Cubit<AppState> {
     currentIndex = index;
     emit(AppChangeBottomNavBarState(index));
   }
-
-
 }

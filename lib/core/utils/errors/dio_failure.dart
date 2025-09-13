@@ -1,6 +1,6 @@
 
 import 'package:dio/dio.dart';
-import 'package:madunia_admin/core/utils/errors/failure.dart';
+import 'package:madunia/core/utils/errors/failure.dart';
 
 class ServerFailure extends Failure {
   ServerFailure(super.message);
