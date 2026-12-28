@@ -17,11 +17,11 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      # Flutter version from .fvmrc; the repo VARIABLE ADMIN_FLUTTER_VERSION overrides it.
+      # Flutter 3.44.6 (pubspec needs Dart 3.9+); the repo VARIABLE ADMIN_FLUTTER_VERSION overrides it.
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-          flutter-version: ${{ vars.ADMIN_FLUTTER_VERSION || '3.32.5' }}
+          flutter-version: ${{ vars.ADMIN_FLUTTER_VERSION || '3.44.6' }}
           cache: true
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings
